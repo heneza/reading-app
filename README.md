@@ -7,6 +7,10 @@ The app is built as a real full-stack prototype: Supabase handles auth,
 database, storage, row-level security, and realtime updates; Next.js handles the
 UI, server actions, API routes, and deployment.
 
+# How this was built
+
+Built in June 2026 with AI coding assistants (mainly Claude, which is why it appears as a contributor). I chose the features, reviewed and tested the changes, and used the project to learn Next.js, Supabase and Postgres row-level security.
+
 ## Current Features
 
 - Email/password auth, username login, Google sign-in, and post-signup onboarding.
